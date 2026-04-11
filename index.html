@@ -11,7 +11,7 @@
 
   nav { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 2.5rem; border-bottom: 0.5px solid #e0e0e0; position: sticky; top: 0; background: #fff; z-index: 10; }
   .nav-logo { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 800; letter-spacing: -0.5px; color: #111; cursor: pointer; }
-  .nav-logo span { color: #5AACBE; }
+  .nav-logo span { color: #5d3c83; }
   .nav-links { display: flex; gap: 2rem; list-style: none; }
   .nav-links a { text-decoration: none; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #666; transition: color 0.2s; cursor: pointer; }
   .nav-links a:hover, .nav-links a.active { color: #111; }
@@ -23,7 +23,7 @@
   .hero-tag { font-size: 11px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: #999; margin-bottom: 1.25rem; display: flex; align-items: center; gap: 8px; }
   .hero-tag::before { content: ''; display: inline-block; width: 20px; height: 1px; background: #ccc; }
   .hero h1 { font-family: 'Barlow Condensed', sans-serif; font-size: clamp(52px, 10vw, 88px); font-weight: 800; line-height: 0.95; letter-spacing: -2px; margin-bottom: 1.5rem; }
-  .hero h1 em { font-style: normal; color: #5AACBE; }
+  .hero h1 em { font-style: normal; color: #5d3c83; }
   .hero p { font-size: 16px; color: #666; line-height: 1.7; max-width: 480px; font-weight: 300; }
 
   .divider { height: 0.5px; background: #e0e0e0; margin: 0 2.5rem; }
@@ -40,7 +40,6 @@
   .stat-num { font-family: 'Barlow Condensed', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -1px; line-height: 1; margin-bottom: 4px; }
   .stat-label { font-size: 12px; color: #999; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
 
-  /* Home roster grid */
   .roster-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: #e0e0e0; border: 0.5px solid #e0e0e0; border-radius: 12px; overflow: hidden; margin-bottom: 1px; }
   .player-card { background: #fff; padding: 1.5rem 1.25rem; transition: background 0.15s; cursor: pointer; }
   .player-card:hover { background: #f7f7f7; }
@@ -50,16 +49,13 @@
   .player-role { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; background: #f0f0f0; color: #666; padding: 3px 8px; border-radius: 6px; border: 0.5px solid #e0e0e0; }
   .player-flag { font-size: 16px; margin-bottom: 0.75rem; display: block; }
 
-  /* Home support staff row */
   .staff-row-wrapper { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: transparent; margin-bottom: 2rem; }
   .staff-row-spacer { background: transparent; }
   .staff-home-card { background: #fff; padding: 1.5rem 1.25rem; border: 0.5px solid #e0e0e0; transition: background 0.15s; }
   .staff-home-card:hover { background: #f7f7f7; }
 
-  /* ── ROSTER DETAIL PAGE ── */
+  /* Roster detail page */
   .roster-page { padding: 3.5rem 2.5rem; }
-
-  /* Full-width stacked player cards */
   .roster-stack { display: flex; flex-direction: column; gap: 1px; background: #e0e0e0; border: 0.5px solid #e0e0e0; border-radius: 12px; overflow: hidden; margin-bottom: 2rem; }
   .roster-stack-card { background: #fff; padding: 2rem; display: flex; gap: 2rem; align-items: flex-start; transition: background 0.15s; }
   .roster-stack-card:hover { background: #f7f7f7; }
@@ -73,7 +69,6 @@
   .pstat-num { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 800; line-height: 1; margin-bottom: 2px; }
   .pstat-label { font-size: 10px; color: #999; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
 
-  /* Enlarged support staff */
   .staff-label { font-size: 11px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: #999; margin-bottom: 1rem; display: flex; align-items: center; gap: 8px; }
   .staff-label::before { content: ''; display: inline-block; width: 20px; height: 1px; background: #ccc; }
   .staff-list { display: flex; flex-direction: column; gap: 1px; background: #e0e0e0; border: 0.5px solid #e0e0e0; border-radius: 12px; overflow: hidden; }
@@ -85,24 +80,22 @@
   .staff-meta { font-size: 13px; color: #888; margin-bottom: 8px; }
   .staff-role { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; background: #f0f0f0; color: #666; padding: 3px 8px; border-radius: 6px; border: 0.5px solid #e0e0e0; }
 
-  /* About page */
   .about-page { padding: 4rem 2.5rem; max-width: 800px; }
   .about-page h1 { font-family: 'Barlow Condensed', sans-serif; font-size: 56px; font-weight: 800; letter-spacing: -2px; line-height: 0.95; margin-bottom: 2rem; }
-  .about-page h1 em { font-style: normal; color: #5AACBE; }
+  .about-page h1 em { font-style: normal; color: #5d3c83; }
   .about-block { margin-bottom: 2.5rem; }
   .about-block h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; margin-bottom: 0.75rem; letter-spacing: -0.3px; }
   .about-block p { font-size: 15px; color: #666; line-height: 1.8; font-weight: 300; }
 
-  /* Contact page */
   .contact-page { padding: 4rem 2.5rem; max-width: 700px; }
   .contact-page h1 { font-family: 'Barlow Condensed', sans-serif; font-size: 56px; font-weight: 800; letter-spacing: -2px; line-height: 0.95; margin-bottom: 0.5rem; }
-  .contact-page h1 em { font-style: normal; color: #5AACBE; }
+  .contact-page h1 em { font-style: normal; color: #5d3c83; }
   .contact-page .sub { font-size: 15px; color: #888; margin-bottom: 3rem; font-weight: 300; }
   .contact-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: #e0e0e0; border: 0.5px solid #e0e0e0; border-radius: 12px; overflow: hidden; margin-bottom: 3rem; }
   .contact-card { background: #fff; padding: 1.5rem; }
   .contact-card-label { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #999; margin-bottom: 0.5rem; }
   .contact-card-name { font-size: 15px; font-weight: 500; margin-bottom: 0.25rem; }
-  .contact-card-email { font-size: 13px; color: #5AACBE; text-decoration: none; }
+  .contact-card-email { font-size: 13px; color: #5d3c83; text-decoration: none; }
   .contact-card-email:hover { text-decoration: underline; }
   .form-section-label { font-size: 11px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: #999; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 8px; }
   .form-section-label::before { content: ''; display: inline-block; width: 20px; height: 1px; background: #ccc; }
@@ -111,7 +104,7 @@
   .form-group { display: flex; flex-direction: column; gap: 6px; }
   .form-group label { font-size: 12px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #999; }
   .form-group input, .form-group textarea { padding: 10px 14px; border: 0.5px solid #e0e0e0; border-radius: 8px; font-family: 'Barlow', sans-serif; font-size: 14px; color: #111; background: #fff; outline: none; transition: border-color 0.2s; }
-  .form-group input:focus, .form-group textarea:focus { border-color: #5AACBE; }
+  .form-group input:focus, .form-group textarea:focus { border-color: #5d3c83; }
   .form-group textarea { resize: vertical; min-height: 100px; }
   .submit-btn { display: inline-block; margin-top: 0.5rem; padding: 12px 28px; background: #111; color: #fff; border: none; border-radius: 8px; font-family: 'Barlow', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: background 0.2s; align-self: flex-start; }
   .submit-btn:hover { background: #333; }
@@ -174,8 +167,8 @@
       <div class="org-stats">
         <div class="stat"><div class="stat-num">1</div><div class="stat-label">Active team</div></div>
         <div class="stat"><div class="stat-num">5</div><div class="stat-label">Players</div></div>
-        <div class="stat"><div class="stat-num">4</div><div class="stat-label">Tournaments</div></div>
-        <div class="stat"><div class="stat-num">0</div><div class="stat-label">Top finishes</div></div>
+        <div class="stat"><div class="stat-num">5</div><div class="stat-label">Tournaments</div></div>
+        <div class="stat"><div class="stat-num">1</div><div class="stat-label">Top finishes</div></div>
       </div>
     </div>
   </section>
@@ -184,7 +177,7 @@
 
   <section class="section">
     <div class="section-label">Roster</div>
-    <div class="roster-grid">
+    <div class="roster-grid" style="margin-bottom:2rem;">
       <div class="player-card" onclick="showPage('roster')">
         <span class="player-flag">🇸🇪</span>
         <img class="player-photo" src="quickz.png" alt="QuickZ">
@@ -222,30 +215,36 @@
       </div>
     </div>
 
-    <div class="staff-row-wrapper">
-      <div class="staff-row-spacer"></div>
-      <div class="staff-home-card" style="border:0.5px solid #e0e0e0; border-radius:0 0 0 12px;">
+    <div class="section-label" style="margin-top: 2.5rem;">Staff</div>
+    <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #e0e0e0; border: 0.5px solid #e0e0e0; border-radius: 12px; overflow: hidden; margin-bottom: 2rem;">
+      <div class="player-card">
         <span class="player-flag">🇸🇪</span>
         <img class="player-photo" src="elias.png" alt="Elias Frithioff">
         <div class="player-name" style="font-size:14px; font-weight:500; color:#111; margin-bottom:2px;">Elias Frithioff</div>
         <div class="player-name">Age 17</div>
         <span class="player-role">Coach</span>
       </div>
-      <div class="staff-home-card" style="border:0.5px solid #e0e0e0; border-left:none; border-right:none;">
+      <div class="player-card">
+        <span class="player-flag">🇸🇪</span>
+        <img class="player-photo" src="loa.png" alt="Loa Landin">
+        <div class="player-name" style="font-size:14px; font-weight:500; color:#111; margin-bottom:2px;">Loa Landin</div>
+        <div class="player-name">Age 17</div>
+        <span class="player-role">Manager</span>
+      </div>
+      <div class="player-card">
         <span class="player-flag">🇧🇷</span>
         <img class="player-photo" src="sofia.png" alt="Sofia de Almeida Vastad">
         <div class="player-name" style="font-size:14px; font-weight:500; color:#111; margin-bottom:2px;">Sofia de Almeida Vastad</div>
         <div class="player-name">Age 19</div>
         <span class="player-role">Equipment Manager</span>
       </div>
-      <div class="staff-home-card" style="border:0.5px solid #e0e0e0; border-radius:0 0 12px 0;">
+      <div class="player-card">
         <span class="player-flag">🇸🇪</span>
         <img class="player-photo" src="noel.png" alt="Noel Salminen">
         <div class="player-name" style="font-size:14px; font-weight:500; color:#111; margin-bottom:2px;">Noel Salminen</div>
         <div class="player-name">Age 16</div>
         <span class="player-role">Stress Reliever</span>
       </div>
-      <div class="staff-row-spacer"></div>
     </div>
   </section>
 
@@ -268,14 +267,13 @@
           <div class="roster-stack-name">John Dedorsson &nbsp;🇸🇪&nbsp; Age 15</div>
           <span class="roster-stack-role">IGL</span>
           <div class="player-stats">
-            <div class="pstat"><div class="pstat-num">4</div><div class="pstat-label">Tournaments</div></div>
-            <div class="pstat"><div class="pstat-num">0</div><div class="pstat-label">Trophies</div></div>
+            <div class="pstat"><div class="pstat-num">5</div><div class="pstat-label">Tournaments</div></div>
+            <div class="pstat"><div class="pstat-num">1</div><div class="pstat-label">Trophies</div></div>
             <div class="pstat"><div class="pstat-num">5000</div><div class="pstat-label">Hours played</div></div>
             <div class="pstat"><div class="pstat-num">0%</div><div class="pstat-label">Win rate</div></div>
           </div>
         </div>
       </div>
-
       <div class="roster-stack-card">
         <img class="roster-stack-photo" src="lainen.png" alt="LaineN">
         <div class="roster-stack-info">
@@ -283,14 +281,13 @@
           <div class="roster-stack-name">Neo Salminen &nbsp;🇸🇪&nbsp; Age 17</div>
           <span class="roster-stack-role">Fragger</span>
           <div class="player-stats">
-            <div class="pstat"><div class="pstat-num">4</div><div class="pstat-label">Tournaments</div></div>
-            <div class="pstat"><div class="pstat-num">0</div><div class="pstat-label">Trophies</div></div>
+            <div class="pstat"><div class="pstat-num">5</div><div class="pstat-label">Tournaments</div></div>
+            <div class="pstat"><div class="pstat-num">1</div><div class="pstat-label">Trophies</div></div>
             <div class="pstat"><div class="pstat-num">2000</div><div class="pstat-label">Hours played</div></div>
             <div class="pstat"><div class="pstat-num">0%</div><div class="pstat-label">Win rate</div></div>
           </div>
         </div>
       </div>
-
       <div class="roster-stack-card">
         <img class="roster-stack-photo" src="gunnar.png" alt="Gunnar">
         <div class="roster-stack-info">
@@ -298,14 +295,13 @@
           <div class="roster-stack-name">Vidar Görgensson &nbsp;🇸🇪&nbsp; Age 17</div>
           <span class="roster-stack-role">Anchor</span>
           <div class="player-stats">
-            <div class="pstat"><div class="pstat-num">4</div><div class="pstat-label">Tournaments</div></div>
-            <div class="pstat"><div class="pstat-num">0</div><div class="pstat-label">Trophies</div></div>
+            <div class="pstat"><div class="pstat-num">5</div><div class="pstat-label">Tournaments</div></div>
+            <div class="pstat"><div class="pstat-num">1</div><div class="pstat-label">Trophies</div></div>
             <div class="pstat"><div class="pstat-num">70</div><div class="pstat-label">Hours played</div></div>
             <div class="pstat"><div class="pstat-num">0%</div><div class="pstat-label">Win rate</div></div>
           </div>
         </div>
       </div>
-
       <div class="roster-stack-card">
         <img class="roster-stack-photo" src="staaf.png" alt="Staaf">
         <div class="roster-stack-info">
@@ -313,14 +309,13 @@
           <div class="roster-stack-name">Olle Staaf &nbsp;🇸🇪&nbsp; Age 17</div>
           <span class="roster-stack-role">Support</span>
           <div class="player-stats">
-            <div class="pstat"><div class="pstat-num">4</div><div class="pstat-label">Tournaments</div></div>
-            <div class="pstat"><div class="pstat-num">0</div><div class="pstat-label">Trophies</div></div>
+            <div class="pstat"><div class="pstat-num">5</div><div class="pstat-label">Tournaments</div></div>
+            <div class="pstat"><div class="pstat-num">1</div><div class="pstat-label">Trophies</div></div>
             <div class="pstat"><div class="pstat-num">80</div><div class="pstat-label">Hours played</div></div>
             <div class="pstat"><div class="pstat-num">0%</div><div class="pstat-label">Win rate</div></div>
           </div>
         </div>
       </div>
-
       <div class="roster-stack-card">
         <img class="roster-stack-photo" src="fose.png" alt="DarkLordFose">
         <div class="roster-stack-info">
@@ -328,8 +323,8 @@
           <div class="roster-stack-name">Isak Nordvall &nbsp;🇸🇪&nbsp; Age 18</div>
           <span class="roster-stack-role">AWPER</span>
           <div class="player-stats">
-            <div class="pstat"><div class="pstat-num">4</div><div class="pstat-label">Tournaments</div></div>
-            <div class="pstat"><div class="pstat-num">0</div><div class="pstat-label">Trophies</div></div>
+            <div class="pstat"><div class="pstat-num">5</div><div class="pstat-label">Tournaments</div></div>
+            <div class="pstat"><div class="pstat-num">1</div><div class="pstat-label">Trophies</div></div>
             <div class="pstat"><div class="pstat-num">3700</div><div class="pstat-label">Hours played</div></div>
             <div class="pstat"><div class="pstat-num">0%</div><div class="pstat-label">Win rate</div></div>
           </div>
@@ -345,6 +340,14 @@
           <div class="staff-name">Elias Frithioff</div>
           <div class="staff-meta">🇸🇪 &nbsp;Age 17</div>
           <span class="staff-role">Coach</span>
+        </div>
+      </div>
+      <div class="staff-card">
+        <img class="staff-photo" src="loa.png" alt="Loa Landin">
+        <div class="staff-info">
+          <div class="staff-name">Loa Landin</div>
+          <div class="staff-meta">🇸🇪 &nbsp;Age 17</div>
+          <span class="staff-role">Manager</span>
         </div>
       </div>
       <div class="staff-card">
@@ -413,12 +416,12 @@
       <div class="contact-card">
         <div class="contact-card-label">General inquiries</div>
         <div class="contact-card-name">What Esports</div>
-        <a class="contact-card-email" href="mailto:whattiktok67@gmail.com">whattiktok67@gmail.com</a>
+        <a class="contact-card-email" href="/cdn-cgi/l/email-protection#f2859a9386869b99869d99c4c5b2959f939b9edc919d9f"><span class="__cf_email__" data-cfemail="1f68777e6b6b76746b707429285f78727e7673317c7072">[email&#160;protected]</span></a>
       </div>
       <div class="contact-card">
         <div class="contact-card-label">Management</div>
         <div class="contact-card-name">Vidar Görgensson</div>
-        <a class="contact-card-email" href="mailto:vgorgensson@gmail.com">vgorgensson@gmail.com</a>
+        <a class="contact-card-email" href="/cdn-cgi/l/email-protection#f88e9f978a9f9d968b8b9796b89f95999194d69b9795"><span class="__cf_email__" data-cfemail="d3a5b4bca1b4b6bda0a0bcbd93b4beb2babffdb0bcbe">[email&#160;protected]</span></a>
       </div>
     </div>
     <div class="form-section-label">Apply to join</div>
